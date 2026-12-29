@@ -16648,6 +16648,14 @@
       },
       "CompanyEconomicModel200Response": {
         "type": "object",
+        "not": {
+          "required": [
+            "status",
+            "jobId",
+            "message"
+          ],
+          "type": "object"
+        },
         "properties": {
           "summary": {
             "$ref": "#/components/schemas/CompanyEconomicModel200ResponseSummary"
@@ -18269,6 +18277,14 @@
       },
       "FundExposureModel200Response": {
         "type": "object",
+        "not": {
+          "required": [
+            "status",
+            "jobId",
+            "message"
+          ],
+          "type": "object"
+        },
         "properties": {
           "summary": {
             "$ref": "#/components/schemas/FundExposureModel200ResponseSummary"

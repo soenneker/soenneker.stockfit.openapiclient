@@ -4946,6 +4946,14 @@
                         }
                       }
                     }
+                  },
+                  "not": {
+                    "type": "object",
+                    "required": [
+                      "status",
+                      "jobId",
+                      "message"
+                    ]
                   }
                 }
               }
@@ -23933,6 +23941,14 @@
                         }
                       }
                     }
+                  },
+                  "not": {
+                    "type": "object",
+                    "required": [
+                      "status",
+                      "jobId",
+                      "message"
+                    ]
                   }
                 }
               }
