@@ -2,7 +2,7 @@
   "descriptionHash": "63575F27FA0CF42988CACE5FCC44E2484A4A7F00FA58691929FFF0653D7E30F1F4738495A2958889A562A8868B3AE5299979B13E06427161E7E7D39C3E9CE6D4",
   "descriptionLocation": "../../openapi.fixed.json",
   "lockFileVersion": "1.0.0",
-  "kiotaVersion": "1.38.0",
+  "kiotaVersion": "1.40.0",
   "clientClassName": "StockFitOpenApiClient",
   "typeAccessModifier": "Public",
   "clientNamespaceName": "Soenneker.StockFit.OpenApiClient",
